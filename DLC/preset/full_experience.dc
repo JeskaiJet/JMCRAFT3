@@ -1,0 +1,21 @@
+[DisplayName]
+zh_cn = "额外体验"
+en_us = "Full Experience"
+
+[tip]
+zh_cn = "启用 DLC Manager 管理的 Distant Horizons、Iris 和光影包。其他内容已随核心包默认加载。"
+en_us = "Enables the Distant Horizons, Iris, and shader packs managed by DLC Manager. Everything else is already loaded by the core pack."
+
+enable = [
+  "DistantHorizons",
+  "Iris",
+  "ShaderpackBSL",
+  "ShaderpackComplementaryReimagined",
+  "ShaderpackComplementaryUnbound",
+  "ShaderpackPhoton",
+  "ShaderpackSuperDuperVanilla"
+]
+
+conflicts = []
+
+alarm = false

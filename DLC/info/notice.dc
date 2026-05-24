@@ -1,0 +1,24 @@
+isNoticeEnabled = true
+neverShow = false
+ShowFrequency = "perlaunchmanager"
+
+[Title]
+en_us = "JMCRAFT3 Notice"
+zh_cn = "啾咪Craft 3"
+
+[Subhead]
+enabled = "true"
+en_us = "Check resources and updates before playing"
+zh_cn = "V3.0"
+
+[Contents]
+en_us = """# JMCRAFT3
+
+- On first launch, open DLC Manager and check for updates or required resources.
+- If DLC Manager asks you to download, enable, or disable content, restart the game afterwards.
+- On lower-end PCs, disable shaders first and be careful with Distant Horizons.
+- For multiplayer, make sure everyone uses the same pack version."""
+zh_cn = """# 啾咪Craft 3
+
+- 客户端默认只加载核心必要Mod。
+- 可以在DLC管理器中启用额外的增强体验Mod，但是会增加性能压力。"""

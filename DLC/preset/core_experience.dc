@@ -1,0 +1,21 @@
+[DisplayName]
+zh_cn = "核心游戏体验"
+en_us = "Core Gameplay"
+
+[tip]
+zh_cn = "核心包默认体验：玩法内容、前置库、QoL、资源包与一般外观保留；只关闭 Distant Horizons 和光影相关内容。"
+en_us = "Default core pack: gameplay, libraries, QoL, resource packs, and regular visuals remain enabled; only Distant Horizons and shader-related content are disabled."
+
+enable = []
+
+conflicts = [
+  "DistantHorizons",
+  "Iris",
+  "ShaderpackBSL",
+  "ShaderpackComplementaryReimagined",
+  "ShaderpackComplementaryUnbound",
+  "ShaderpackPhoton",
+  "ShaderpackSuperDuperVanilla"
+]
+
+alarm = false

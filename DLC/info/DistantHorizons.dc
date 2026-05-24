@@ -1,0 +1,19 @@
+[basic]
+identifier = "DistantHorizons"
+type = "mod"
+file_name = "DistantHorizons-3.0.3-b-1.21.1-fabric-neoforge.jar"
+appliedTarget = "mods"
+isInList = true
+isHidden = false
+AllowEnableByAll = false
+alarm = false
+dependencies = ""
+conflicts = ""
+
+[DisplayName]
+zh_cn = "Distant Horizons"
+en_us = "Distant Horizons"
+
+[tip]
+zh_cn = "远景渲染。提升视距观感，但会增加显存、内存和 CPU/GPU 压力。"
+en_us = "Long-distance terrain rendering. Improves view distance visuals but costs VRAM, RAM, CPU, and GPU time."

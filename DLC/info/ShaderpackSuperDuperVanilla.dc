@@ -1,0 +1,21 @@
+[basic]
+identifier = "ShaderpackSuperDuperVanilla"
+type = "others"
+file_name = "superDuperVanilla.zip"
+appliedTarget = "shaderpacks"
+isInList = true
+isHidden = false
+AllowEnableByAll = false
+alarm = false
+dependencies = [
+  "Iris"
+]
+conflicts = ""
+
+[DisplayName]
+zh_cn = "Super Duper Vanilla 光影"
+en_us = "Super Duper Vanilla Shaders"
+
+[tip]
+zh_cn = "Super Duper Vanilla 光影包。启用后仍需在视频设置中选择具体光影。"
+en_us = "Super Duper Vanilla shader pack. After enabling, select it in video settings."

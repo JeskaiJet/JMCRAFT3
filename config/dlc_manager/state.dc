@@ -1,0 +1,12 @@
+[DLC]
+
+[resource_pack:DLC|Minecraft-Mod-Language-Modpack-Converted-1]
+  [21]
+    [1]
+      [zip]
+        enabled = true
+        appliedTargets = ["resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip"]
+
+[presets]
+core_experience = "On"
+full_experience = "Off"

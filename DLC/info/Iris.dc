@@ -1,0 +1,19 @@
+[basic]
+identifier = "Iris"
+type = "mod"
+file_name = "iris-neoforge-1.8.12+mc1.21.1.jar"
+appliedTarget = "mods"
+isInList = true
+isHidden = false
+AllowEnableByAll = false
+alarm = false
+dependencies = ""
+conflicts = ""
+
+[DisplayName]
+zh_cn = "Iris 光影支持"
+en_us = "Iris Shader Support"
+
+[tip]
+zh_cn = "启用光影包支持。需要 Sodium，低配电脑不建议默认开启。"
+en_us = "Enables shader pack support. Requires Sodium and is not recommended by default on lower-end PCs."
