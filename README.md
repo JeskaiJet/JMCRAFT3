@@ -15,7 +15,7 @@ Minecraft 1.21.1 NeoForge modpack baseline.
 Remote update repository:
 
 ```toml
-updateGithubRepo = "https://gh-proxy.org/https://github.com/JeskaiJet/JMCRAFT3"
+updateGithubRepo = "https://github.com/JeskaiJet/JMCRAFT3"
 ```
 
 Current version:

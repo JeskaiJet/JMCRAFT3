@@ -35,7 +35,7 @@ noticePanelOffsetY = 0
 noticePanelWidth = 0
 noticePanelHeight = 0
 modpackUrl = ""
-updateGithubRepo = "https://gh-proxy.org/https://github.com/JeskaiJet/JMCRAFT3"
+updateGithubRepo = "https://github.com/JeskaiJet/JMCRAFT3"
 
 [downloads]
 maxConcurrentDownloads = 5
